@@ -20,7 +20,7 @@ The world identifies itself as The Matrix: Overloaded, the name its codebase was
 | **Contents** | 8 source files · 1 map · 9 icon sheets · 15 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/matrix-new-beginnings
+https://atomixentertainment.org/matrix-new-beginnings
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
